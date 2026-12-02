@@ -1,0 +1,32 @@
+{
+    "name": "ksfraser/ksf-investment",
+    "description": "Investment planning calculation engines (ksfraser\\Investment). Plan types, tax ledger, valuation, revaluation math.",
+    "type": "library",
+    "license": "proprietary",
+    "version": "1.0.0",
+    "authors": [
+        { "name": "Kevin Fraser", "email": "kevin@ksfraser.ca" }
+    ],
+    "require": {
+        "php": ">=7.3"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ksfraser\\Investment\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Ksfraser\\Investment\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "platform": {
+            "php": "7.4.33"
+        },
+        "sort-packages": true
+    }
+}
